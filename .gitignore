@@ -1,39 +1,17 @@
-
-# Dependencies
 node_modules/
-
-# Environment variables and secrets
 .env
 .env.*
 !.env.example
 
-# Expo
 .expo/
 .expo-shared/
 web-build/
-
-# React Native
-android/
-ios/
-
-# Build outputs
 dist/
 build/
 coverage/
 
-# Logs
-npm-debug.log*
-yarn-debug.log*
-pnpm-debug.log*
-
-# OS files
+*.log
 .DS_Store
 Thumbs.db
-
-# IDE
 .vscode/
 .idea/
-
-# Temporary files
-*.tmp
-*.log
